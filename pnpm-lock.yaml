@@ -31,8 +31,8 @@ importers:
         specifier: ^0.4.0
         version: 0.4.0
       '@rocicorp/zero':
-        specifier: 1.13.0-canary.5
-        version: 1.13.0-canary.5(@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1))
+        specifier: 1.13.0-canary.11
+        version: 1.13.0-canary.11(@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1))
       '@ts-morph/common':
         specifier: ^0.28.1
         version: 0.28.1
@@ -116,7 +116,7 @@ importers:
         version: 8.20.0
       '@vitest/browser':
         specifier: ^4.1.10
-        version: 4.1.10(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.6.6)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)))
+        version: 4.1.10(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.1.1)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)))
       drizzle-kit:
         specifier: ^0.31.10
         version: 0.31.10
@@ -2056,8 +2056,8 @@ packages:
   '@protobufjs/utf8@1.1.2':
     resolution: {integrity: sha512-b1UQwcEZ4yCnMCD8DAL1VlbvBJE9/IX4FTIp7BG1xYpf29SLazLSrqUkj4w7Y5y7cCVP6E5tcqqcI0xemPkHug==}
 
-  '@rocicorp/lock@2.0.1':
-    resolution: {integrity: sha512-dKWMCEPZWrgzeeBsSlihM0bVzc6Oe/wfPIxbl9ZCULDU/o7g9i2Sh9qRWLagDXSZcHBuVV9YLMbjQ1okrp+tYg==}
+  '@rocicorp/lock@2.0.2':
+    resolution: {integrity: sha512-pUwaB5m7Qh3/jrhMSk+HiC7p/uAxku3Gu5NgYNkI5wBhCeJU6VI5rq0xHKIyrPsUhbONEmXuSF45trxy2r9dWg==}
     engines: {node: '>=22.0.0'}
 
   '@rocicorp/logger@6.2.0':
@@ -2071,8 +2071,8 @@ packages:
     engines: {node: 22.x || 24.x}
     hasBin: true
 
-  '@rocicorp/zero@1.13.0-canary.5':
-    resolution: {integrity: sha512-G7cEw7yfTb4j5SI4oeAhJY/6k1hxNwOgsP0KICLrlkjvmrEtTyCgip+vgO7puB2NsCzXiFfdzKYjo5BCiMoTiw==}
+  '@rocicorp/zero@1.13.0-canary.11':
+    resolution: {integrity: sha512-gVdfHrbwPe2WwuwMP4Qxg6gZMVGEqmS71qeBKc06usbkjlAqUmnNydRLi3flfuQ7FvHkjcxne0HXYc/YisRm8g==}
     engines: {node: '>=22'}
     hasBin: true
 
@@ -2393,9 +2393,6 @@ packages:
 
   '@types/node@26.1.1':
     resolution: {integrity: sha512-nxAkRSVkN1Y0JC1W8ky/fTfkGsMmcrRsbx+3XoZE+rMOX71kLYTV7fLXpqud1GpbpP5TuffXFqfX7fH2GgZREw==}
-
-  '@types/node@26.6.6':
-    resolution: {integrity: sha512-MzQj+8Kx3XI40OmUAE6Qoh58ZMNstNNMwn2nfd3qWsfe7nDNSqJNzes4njhz6AHwrSHOffSLwXU6yb474Q4aog==}
 
   '@types/pg-pool@2.0.7':
     resolution: {integrity: sha512-U4CwmGVQcbEuqpyju8/ptOKg6gEC+Tqsvj2xS9o1g71bUh8twxnC6ZL5rZKCsGN0iyH0CwgUyc9VR5owNQF9Ng==}
@@ -4217,9 +4214,6 @@ packages:
   undici-types@8.3.0:
     resolution: {integrity: sha512-j375ScV60dom+YkPFIfTLcOiPxkN/buHz5GobjLhixFuANaNs3C9l4GmrWqejgXWJ7BbJcFYpTEUkS1Ge8bpZQ==}
 
-  undici-types@8.9.0:
-    resolution: {integrity: sha512-KTDyRTYX8sWmKXAikPHHSyc63CRPETMctyjKFupcC6OBLXT3xsN0e9aF7m+mIXutFWpUXuedtowG7iLOzp0kQg==}
-
   undici@7.24.7:
     resolution: {integrity: sha512-H/nlJ/h0ggGC+uRL3ovD+G0i4bqhvsDOpbDv7At5eFLlj2b41L8QliGbnl2H7SnDiYhENphh1tQFJZf+MyfLsQ==}
     engines: {node: '>=20.18.1'}
@@ -4418,18 +4412,6 @@ packages:
 
   ws@8.21.0:
     resolution: {integrity: sha512-Vsp28b7DRcimFQvrqu2Wek3z1iYxDCWqHYB8Qsnk/S4RfaCQzPGPyBNuVjJV3cd6UiKtUtp6sNM77gWvzcCH+g==}
-    engines: {node: '>=10.0.0'}
-    peerDependencies:
-      bufferutil: ^4.0.1
-      utf-8-validate: '>=5.0.2'
-    peerDependenciesMeta:
-      bufferutil:
-        optional: true
-      utf-8-validate:
-        optional: true
-
-  ws@8.22.2:
-    resolution: {integrity: sha512-/rEZ2ejown2N5gxVTHUu9bVVC7ttu0/Tgzf5hbTOixR3Fs7mbbXgn2DbdbcKgJOmpQMtrIUWivtYuVMnp/W/yA==}
     engines: {node: '>=10.0.0'}
     peerDependencies:
       bufferutil: ^4.0.1
@@ -4991,7 +4973,7 @@ snapshots:
     dependencies:
       duplexify: 4.1.3
       fastify-plugin: 6.0.1
-      ws: 8.22.2
+      ws: 8.23.1
     transitivePeerDependencies:
       - bufferutil
       - utf-8-validate
@@ -6011,7 +5993,7 @@ snapshots:
 
   '@protobufjs/utf8@1.1.2': {}
 
-  '@rocicorp/lock@2.0.1': {}
+  '@rocicorp/lock@2.0.2': {}
 
   '@rocicorp/logger@6.2.0': {}
 
@@ -6023,7 +6005,7 @@ snapshots:
     dependencies:
       node-gyp-build: 4.8.4
 
-  '@rocicorp/zero@1.13.0-canary.5(@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1))':
+  '@rocicorp/zero@1.13.0-canary.11(@opentelemetry/core@2.12.1(@opentelemetry/api@1.9.1))':
     dependencies:
       '@badrap/valita': 0.5.5
       '@databases/escape-identifier': 1.0.3
@@ -6043,7 +6025,7 @@ snapshots:
       '@opentelemetry/sdk-trace-node': 2.12.0(@opentelemetry/api@1.9.1)
       '@opentelemetry/semantic-conventions': 1.43.0
       '@postgresql-typed/oids': 0.2.0
-      '@rocicorp/lock': 2.0.1
+      '@rocicorp/lock': 2.0.2
       '@rocicorp/logger': 6.2.0
       '@rocicorp/zero-sqlite3': 1.2.0
       '@standard-schema/spec': 1.1.0
@@ -6268,7 +6250,7 @@ snapshots:
 
   '@types/docker-modem@3.0.6':
     dependencies:
-      '@types/node': 26.1.1
+      '@types/node': 25.9.5
       '@types/ssh2': 1.15.5
 
   '@types/dockerode@4.0.1':
@@ -6299,10 +6281,6 @@ snapshots:
     dependencies:
       undici-types: 8.3.0
 
-  '@types/node@26.6.6':
-    dependencies:
-      undici-types: 8.9.0
-
   '@types/pg-pool@2.0.7':
     dependencies:
       '@types/pg': 8.20.0
@@ -6323,11 +6301,11 @@ snapshots:
 
   '@types/ssh2-streams@0.1.13':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 25.9.5
 
   '@types/ssh2@0.5.52':
     dependencies:
-      '@types/node': 26.6.6
+      '@types/node': 25.9.5
       '@types/ssh2-streams': 0.1.13
 
   '@types/ssh2@1.15.5':
@@ -6355,16 +6333,16 @@ snapshots:
       - utf-8-validate
       - vite
 
-  '@vitest/browser@4.1.10(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.6.6)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)))':
+  '@vitest/browser@4.1.10(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))(vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.1.1)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)))':
     dependencies:
       '@blazediff/core': 1.9.1
-      '@vitest/mocker': 4.1.10(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.10(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))
       '@vitest/utils': 4.1.10
       magic-string: 0.30.21
       pngjs: 7.0.0
       sirv: 3.0.2
       tinyrainbow: 3.1.0
-      vitest: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.6.6)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))
+      vitest: 4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.1.1)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))
       ws: 8.21.0
     transitivePeerDependencies:
       - bufferutil
@@ -6414,21 +6392,21 @@ snapshots:
     optionalDependencies:
       vite: 7.3.1(@types/node@25.9.5)(tsx@4.23.0)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.10(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.10(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.10
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)
+      vite: 7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)
 
-  '@vitest/mocker@4.1.12(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))':
+  '@vitest/mocker@4.1.12(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))':
     dependencies:
       '@vitest/spy': 4.1.12
       estree-walker: 3.0.3
       magic-string: 0.30.21
     optionalDependencies:
-      vite: 7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)
+      vite: 7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)
 
   '@vitest/pretty-format@4.1.10':
     dependencies:
@@ -7829,7 +7807,7 @@ snapshots:
       '@protobufjs/path': 1.1.2
       '@protobufjs/pool': 1.1.0
       '@protobufjs/utf8': 1.1.0
-      '@types/node': 26.6.6
+      '@types/node': 25.9.5
       long: 5.3.2
 
   protobufjs@7.6.6:
@@ -8312,8 +8290,6 @@ snapshots:
 
   undici-types@8.3.0: {}
 
-  undici-types@8.9.0: {}
-
   undici@7.24.7: {}
 
   undici@7.30.2: {}
@@ -8360,7 +8336,7 @@ snapshots:
       tsx: 4.23.0
       yaml: 2.9.1
 
-  vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1):
+  vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1):
     dependencies:
       esbuild: 0.27.7
       fdir: 6.5.0(picomatch@4.0.7)
@@ -8369,7 +8345,7 @@ snapshots:
       rollup: 4.68.2
       tinyglobby: 0.2.17
     optionalDependencies:
-      '@types/node': 26.6.6
+      '@types/node': 26.1.1
       fsevents: 2.3.3
       tsx: 4.23.0
       yaml: 2.9.1
@@ -8404,10 +8380,10 @@ snapshots:
     transitivePeerDependencies:
       - msw
 
-  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.6.6)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)):
+  vitest@4.1.12(@opentelemetry/api@1.9.1)(@types/node@26.1.1)(@vitest/coverage-v8@4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10))(@vitest/ui@4.1.10(vitest@4.1.10))(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)):
     dependencies:
       '@vitest/expect': 4.1.12
-      '@vitest/mocker': 4.1.12(vite@7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1))
+      '@vitest/mocker': 4.1.12(vite@7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1))
       '@vitest/pretty-format': 4.1.12
       '@vitest/runner': 4.1.12
       '@vitest/snapshot': 4.1.12
@@ -8424,11 +8400,11 @@ snapshots:
       tinyexec: 1.3.1
       tinyglobby: 0.2.17
       tinyrainbow: 3.2.0
-      vite: 7.3.1(@types/node@26.6.6)(tsx@4.23.0)(yaml@2.9.1)
+      vite: 7.3.1(@types/node@26.1.1)(tsx@4.23.0)(yaml@2.9.1)
       why-is-node-running: 2.3.0
     optionalDependencies:
       '@opentelemetry/api': 1.9.1
-      '@types/node': 26.6.6
+      '@types/node': 26.1.1
       '@vitest/coverage-v8': 4.1.3(@vitest/browser@4.1.10)(vitest@4.1.10)
       '@vitest/ui': 4.1.10(vitest@4.1.10)
     transitivePeerDependencies:
@@ -8476,8 +8452,6 @@ snapshots:
   wrappy@1.0.2: {}
 
   ws@8.21.0: {}
-
-  ws@8.22.2: {}
 
   ws@8.23.1: {}
 
