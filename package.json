@@ -90,7 +90,7 @@
   },
   "devDependencies": {
     "@rocicorp/prettier-config": "^0.4.0",
-    "@rocicorp/zero": "1.12.0",
+    "@rocicorp/zero": "1.13.0",
     "@ts-morph/common": "^0.28.1",
     "@types/node": "^25.9.5",
     "@types/pg": "^8.20.0",
@@ -103,6 +103,8 @@
     "drizzle-orm": "^0.45.2",
     "oxlint": "^1.73.0",
     "oxlint-tsgolint": "^0.20.0",
+    "pg": "8.22.0",
+    "postgres": "3.4.9",
     "prettier": "^3.9.5",
     "tsup": "^8.5.1",
     "typescript": "^6.0.3",

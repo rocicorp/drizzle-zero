@@ -11,3 +11,4 @@ allowBuilds:
   ssh2: true
 minimumReleaseAgeExclude:
   - '@rocicorp/zero'
+  - '@rocicorp/lock@2.0.2'
